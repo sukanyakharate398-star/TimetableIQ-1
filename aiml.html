@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIML | Departments</title>
+    <link rel="stylesheet" href="aiml.css">
+    <link rel="stylesheet" href="department.css">
+</head>
+<body data-department="AIML">
+    <main class="department-page">
+        <p class="eyebrow">Department</p>
+        <h1>Artificial Intelligence and Machine Learning</h1>
+        <p class="abbreviation">AIML</p>
+        <section class="faculty-section" aria-labelledby="faculty-heading">
+            <h2 id="faculty-heading">Faculty Information</h2>
+            <p class="faculty-empty">No faculty information has been configured.</p>
+        </section>
+        <section class="approved-section" aria-labelledby="approved-heading">
+            <h2 id="approved-heading">Approved Timetables</h2>
+            <div class="filters">
+                <select id="filter-year" aria-label="Academic Year"><option value="">All Academic Years</option></select>
+                <select id="filter-semester" aria-label="Semester"><option value="">All Semesters</option></select>
+                <select id="filter-division" aria-label="Division"><option value="">All Divisions</option></select>
+            </div>
+            <div id="approved-timetables"></div>
+        </section>
+        <a class="back-link" href="departments.html">Back to Departments</a>
+    </main>
+    <script src="department.js"></script>
+</body>
+</html>

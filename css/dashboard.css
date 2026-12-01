@@ -1,0 +1,43 @@
+*{box-sizing:border-box;margin:0;padding:0}
+/* Dashboard frame, header, and reusable field controls. */
+body{background:#f4f6fa;color:#263247;font-family:Arial,Helvetica,sans-serif}
+.topbar{min-height:92px;padding:20px 6%;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(110deg,#082b60,#0875ce);color:#fff}
+.eyebrow{margin-bottom:5px;color:#f5d76e;font-size:12px;font-weight:bold}
+.topbar h1{font-size:24px}
+.top-actions{display:flex;gap:10px}
+.home-link{padding:9px 16px;border:1px solid rgba(255,255,255,.7);border-radius:20px;color:#fff;text-decoration:none;font-size:12px;font-weight:bold}
+.dashboard-content{width:min(1120px,calc(100% - 48px));margin:28px auto 50px}
+.panel{margin-bottom:22px;padding:28px;background:#fff;border:1px solid #e4e8ef;border-radius:10px;box-shadow:0 3px 12px rgba(8,43,96,.05)}
+.panel>h2,.section-heading h2{margin-bottom:22px;padding-bottom:14px;border-bottom:1px solid #edf0f5;color:#082b60;font-size:18px}
+.section-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.section-heading h2{flex:1}
+.section-note{margin:-10px 0 18px;color:#68758a;font-size:13px}
+.form-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.field label{display:block;margin-bottom:8px;color:#46536a;font-size:13px;font-weight:bold}
+.field select,.field input{width:100%;height:42px;padding:0 12px;border:1px solid #dce1ea;border-radius:6px;background:#fff;color:#263247;font-size:13px;outline:none}
+.field select:focus,.field input:focus{border-color:#0875ce;box-shadow:0 0 0 3px #e8f2ff}
+.count-field{max-width:260px}
+/* Dynamic divisions, subjects, laboratory names, and batch ranges. */
+.dynamic-grid,.subject-list,.batch-grid{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.division-card,.lab-card,.batch-card,.subject-card{padding:18px;border:1px solid #e4e8ef;border-radius:8px;background:#fafbfe}
+.division-card h3,.batch-card h3{margin-bottom:14px;color:#3156bd;font-size:14px}
+.division-card .field+.field,.batch-card .field+.field{margin-top:14px}
+.add-button,.submit-button{min-height:40px;padding:0 16px;border:0;border-radius:6px;background:#0875ce;color:#fff;font-size:13px;font-weight:bold;cursor:pointer}
+.add-button:hover,.submit-button:hover{background:#082b60}
+.subject-card{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.subject-card .field{min-width:0}
+.remove-button{grid-column:1/-1;justify-self:end;min-height:38px;padding:0 14px;border:1px solid #d45a5a;border-radius:6px;background:#fff;color:#b43b3b;font-size:12px;font-weight:bold;cursor:pointer}
+.remove-button:hover{background:#fff1f1}
+.batch-card{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.batch-card h3{grid-column:1/-1}
+.batch-summary-scroll{margin-top:20px;overflow-x:auto}
+.batch-list{width:100%;border-collapse:collapse;font-size:13px}
+.batch-list th,.batch-list td{padding:11px 12px;border:1px solid #e1e6ef;text-align:left;white-space:nowrap}
+.batch-list th{background:#eef3fb;color:#263247}
+.batch-list tbody tr:nth-child(even){background:#fafbfe}
+.form-message{min-height:18px;margin-top:12px;color:#b43b3b;font-size:13px}
+.form-message.success{color:#237a4b}
+.form-actions{display:flex;justify-content:flex-end;margin-bottom:24px}
+/* Collapse the same form grids at tablet and phone widths. */
+@media(max-width:850px){.form-grid{grid-template-columns:1fr}.dynamic-grid,.subject-list,.batch-grid{grid-template-columns:1fr}.subject-card{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.topbar{padding:18px 20px;align-items:flex-start;gap:14px}.topbar h1{font-size:20px}.top-actions{flex-direction:column}.home-link{text-align:center;padding:8px 12px}.dashboard-content{width:calc(100% - 32px)}.panel{padding:20px}.section-heading{flex-direction:column}.section-heading h2{width:100%}.subject-card,.batch-card{grid-template-columns:1fr}.remove-button,.batch-card h3{grid-column:1}.form-actions .submit-button{width:100%}}

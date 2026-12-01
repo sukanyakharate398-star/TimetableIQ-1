@@ -1,0 +1,111 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f4f6fa; color: #263247; font-family: Arial, Helvetica, sans-serif; }
+.generator { width: min(1100px, calc(100% - 32px)); margin: 24px auto 48px; }
+.page-header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px; background: #082b60; color: #fff; border-radius: 10px; }
+.page-header h1 { margin: 4px 0 0; font-size: 25px; }.eyebrow { margin: 0; color: #f5d76e; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.page-header a { color: #fff; font-weight: bold; text-decoration: none; }
+.panel { margin-top: 16px; padding: 20px; background: #fff; border: 1px solid #e2e7ef; border-radius: 10px; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.panel h2 { margin: 0; color: #263b59; font-size: 19px; }.section-heading p { margin: 6px 0 0; color: #68758a; font-size: 13px; }
+.subject-card { margin-top: 14px; padding: 14px; background: #f8faff; border: 1px solid #e2e7ef; border-radius: 8px; }
+.subject-fields { display: grid; grid-template-columns: 2fr 2fr 1fr; gap: 12px; }
+.field label { display: block; margin-bottom: 6px; font-size: 12px; font-weight: bold; }
+.field input { width: 100%; padding: 10px; border: 1px solid #dce1ea; border-radius: 6px; background: #fff; }
+.secondary-btn,.remove-btn,.primary-btn { padding: 10px 14px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+.secondary-btn { border: 1px solid #0875ce; background: #fff; color: #0875ce; }.remove-btn { margin-top: 10px; border: 1px solid #c0392b; background: #fff; color: #c0392b; }
+.primary-btn { border: 0; background: #0875ce; color: #fff; }.form-error { min-height: 20px; margin: 12px 0 6px; color: #c0392b; }
+.success-message { color: #1e7e34; font-weight: bold; }.table-wrapper { overflow-x: auto; margin-top: 14px; }
+.weekly-grid { width: 100%; min-width: 860px; border-collapse: collapse; table-layout: fixed; }
+.weekly-grid th,.weekly-grid td { border: 1px solid #b8c3d1; padding: 11px 7px; text-align: center; font-size: 12px; }
+.weekly-grid thead th { background: #edf3fb; font-weight: bold; }.weekly-grid tbody th { width: 100px; background: #f8faff; }
+.weekly-grid td span,.weekly-grid td small { display: block; }.weekly-grid td small { margin-top: 5px; color: #58667a; font-size: 11px; }
+.weekly-grid .break-cell { background: #f5f5f5; color: #505b68; font-weight: bold; }
+@media (max-width: 760px) {
+    .page-header,.section-heading { align-items: flex-start; flex-direction: column; }
+    .subject-fields { grid-template-columns: 1fr; }
+}
+@media print {
+    @page { size: landscape; margin: 10mm; }
+    body { background: #fff; color: #111; }.page-header,#subjects,.panel:not(.preview),#validation-message,#generate-timetable,.preview>.section-heading button,#approval-message { display: none !important; }
+    .generator { width: 100%; margin: 0; }.preview { margin: 0; padding: 0; border: 0; }.preview>.section-heading { display: none; }
+    .table-wrapper { overflow: visible; margin: 0; }.weekly-grid { min-width: 0; }
+    .weekly-grid th,.weekly-grid td { padding: 7px 4px; border-color: #222; color: #111; font-size: 9px; }
+    .weekly-grid thead th,.weekly-grid tbody th,.weekly-grid .break-cell { background: #fff !important; }
+    .weekly-grid tr { break-inside: avoid; page-break-inside: avoid; }
+}
+
+.configuration-summary {
+    display: grid;
+    grid-template-columns: minmax(150px, 220px) 1fr;
+    gap: 8px 18px;
+    margin: 18px 0;
+    font-size: 13px;
+}
+
+.configuration-summary dt {
+    color: #58667a;
+    font-weight: bold;
+}
+
+.configuration-summary dd {
+    margin: 0;
+    color: #263247;
+}
+
+.phase-note {
+    margin: 16px 0 0;
+    padding: 12px 14px;
+    border-left: 3px solid #e6b83f;
+    background: #fffaf0;
+    color: #6f5a21;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.review-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.review-actions .primary-btn,
+.review-actions .secondary-btn {
+    margin-top: 0;
+}
+
+.secondary-btn {
+    padding: 10px 14px;
+    border: 1px solid #0875ce;
+    border-radius: 6px;
+    background: #fff;
+    color: #0875ce;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.division-preview {
+    margin-top: 22px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.division-preview h3 {
+    margin: 0 0 10px;
+    color: #263b59;
+    font-size: 16px;
+}
+
+@media (max-width: 760px) {
+    .configuration-summary {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .configuration-summary dd {
+        margin-bottom: 10px;
+    }
+
+    .review-actions {
+        width: 100%;
+    }
+}

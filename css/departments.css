@@ -1,0 +1,41 @@
+*{box-sizing:border-box;margin:0;padding:0}
+/* Student-only department picker and approved timetable filters. */
+body{background:#f5f7fc;color:#263247;font-family:Arial,Helvetica,sans-serif}
+.page-header{position:relative;padding:64px 8% 52px;background:linear-gradient(110deg,#082b60,#0875ce);color:#fff;text-align:center}
+.page-header .eyebrow{margin-bottom:12px;color:#f5d76e;font-size:14px;font-weight:bold}
+.page-header h1{margin-bottom:12px;font-size:36px}
+.page-header>p:last-child{color:#e1eaff}
+.home-link{position:absolute;top:20px;left:8%;color:#fff;font-weight:bold;text-decoration:none}
+.department-grid{width:min(1120px,100%);margin:auto;padding:40px 24px 20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.department-card{min-height:84px;border:1px solid #e0e5ed;border-radius:10px;background:#fff;color:#263b59;box-shadow:0 4px 14px rgba(8,43,96,.06);font-size:17px;font-weight:bold;cursor:pointer}
+.department-card:hover,.department-card.active{border-color:#0875ce;background:#edf4ff;transform:translateY(-2px)}
+.timetable-browser{width:min(1120px,calc(100% - 48px));margin:12px auto 42px;padding:26px;background:#fff;border:1px solid #e0e5ed;border-radius:10px;box-shadow:0 4px 14px rgba(8,43,96,.05)}
+.filter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.field label{display:block;margin-bottom:8px;color:#46536a;font-size:12px;font-weight:bold}
+.field select{width:100%;height:40px;padding:0 10px;border:1px solid #dce1ea;border-radius:6px;background:#fff;color:#263247}
+.field select:disabled{background:#f4f6fa;color:#8a94a6}
+.student-message{min-height:20px;margin:18px 0;color:#667085;font-size:13px}
+.student-message.error,.no-approved{color:#a63a3a}
+.approved-card{margin-top:20px;padding:20px;border:1px solid #e0e5ed;border-radius:8px;background:#fbfcff}
+.approved-card h2{margin-bottom:10px;color:#263b59;font-size:18px}
+.approved-card h3{margin:18px 0 8px;color:#3156bd;font-size:15px}
+.approved-card h4{margin:14px 0 8px;color:#46536a;font-size:13px}
+.approved-meta{margin:5px 0;color:#667085;font-size:12px}
+.table-scroll{overflow:auto;margin-top:12px}
+.weekly-grid,.detail-table{width:100%;min-width:1100px;border-collapse:collapse}
+.weekly-grid th,.weekly-grid td,.detail-table th,.detail-table td{border:1px solid #d6deea;padding:9px 7px;text-align:center;vertical-align:middle;font-size:11px}
+.weekly-grid thead th,.detail-table thead th{background:#edf3fb;color:#263b59}
+.weekly-grid .day-cell{min-width:82px;background:#f8faff;font-weight:bold}
+.weekly-grid thead th span,.weekly-grid thead th small{display:block}
+.weekly-grid thead th small{margin-top:4px;font-weight:normal}
+.weekly-grid td span,.weekly-grid td small{display:block}
+.weekly-grid td small{margin-top:4px;color:#58667a}
+.weekly-grid .break-cell{background:#f5f5f5;color:#505b68;font-weight:bold}
+.weekly-grid .practical-cell{background:#edf8f2}
+.export-actions{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.export-actions a{padding:9px 12px;border-radius:5px;background:#0875ce;color:#fff;font-size:12px;font-weight:bold;text-decoration:none}
+.export-actions a:hover{background:#082b60}
+/* Narrow screens use stacked filters and horizontally scrollable timetable tables. */
+footer{padding:18px;text-align:center;background:#082b60;color:#fff;font-size:11px}
+@media(max-width:900px){.department-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.page-header{padding:68px 18px 38px}.page-header h1{font-size:28px}.home-link{left:18px}.department-grid{grid-template-columns:1fr;padding:28px 18px 16px}.timetable-browser{width:calc(100% - 36px);padding:18px}.filter-grid{grid-template-columns:1fr}}

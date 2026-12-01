@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f7fc;
+    color: #263247;
+    font-family: Arial, sans-serif;
+}
+
+.page-header {
+    position: relative;
+    padding: 64px 8% 52px;
+    background: linear-gradient(110deg, #082b60, #0875ce);
+    color: #fff;
+    text-align: center;
+}
+
+.page-header .eyebrow {
+    margin: 0 0 12px;
+    color: #f5d76e;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+}
+
+.page-header h1 {
+    margin: 0 0 12px;
+    font-size: clamp(30px, 5vw, 44px);
+}
+
+.page-header > p:last-child {
+    margin: 0;
+    color: #e1eaff;
+    line-height: 1.6;
+}
+
+.home-link {
+    position: absolute;
+    top: 20px;
+    left: 8%;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.home-link:hover,
+.home-link:focus-visible {
+    color: #f5d76e;
+}
+
+.department-grid {
+    width: min(1120px, 100%);
+    margin: 0 auto;
+    padding: 48px 24px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.department-card {
+    min-height: 205px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: #fff;
+    border: 1px solid #e0e5ed;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(8, 43, 96, 0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.department-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(8, 43, 96, 0.12);
+}
+
+.department-code {
+    margin: 0 0 12px;
+    color: #3156bd;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+}
+
+.department-card h2 {
+    margin: 0 0 20px;
+    color: #263b59;
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.department-card a {
+    margin-top: auto;
+    color: #1769aa;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.department-card a:hover,
+.department-card a:focus-visible {
+    text-decoration: underline;
+}
+
+footer {
+    padding: 0 24px 28px;
+    text-align: center;
+}
+
+footer a {
+    color: #3156bd;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media (max-width: 800px) {
+    .department-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    .page-header {
+        padding: 70px 7% 38px;
+    }
+
+    .home-link {
+        left: 7%;
+    }
+
+    .department-grid {
+        grid-template-columns: 1fr;
+        padding: 30px 18px;
+    }
+}

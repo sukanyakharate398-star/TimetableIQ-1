@@ -1,0 +1,34 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f7fc;color:#263247}
+.hero{position:relative;min-height:330px;padding:58px 10% 42px;display:flex;align-items:center;justify-content:space-between;gap:40px;background:linear-gradient(110deg,#082b60,#0875ce)}
+.admin-login{position:absolute;top:18px;right:10%;padding:9px 20px;border-radius:22px;background:#f5d76e;color:#082b60;text-decoration:none;font-size:13px;font-weight:bold}
+.hero-content{width:52%;color:#fff}
+.college-name{margin-bottom:10px;color:#f5d76e;font-size:12px;font-weight:bold}
+.hero h1{font-size:34px;line-height:1.25}
+.hero h1 span{color:#f5d76e}
+.hero-line{width:48px;height:3px;margin:16px 0;background:#f5d76e}
+.hero-content>p:last-child{max-width:560px;font-size:13px;line-height:1.8;color:#e1eaff}
+.hero-image{width:43%}
+.hero-image img{display:block;width:100%;height:210px;object-fit:cover;border:3px solid #fff;border-radius:10px}
+.about{max-width:1120px;margin:auto;padding:42px 24px 36px;text-align:center}
+.about h2{font-size:27px;margin-bottom:8px}
+.subtitle{font-size:13px;color:#3156bd;margin-bottom:16px}
+.about-description{max-width:760px;margin:auto;color:#667085;font-size:13px;line-height:1.8}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.feature-card{min-height:190px;padding:24px 18px;background:#fff;border-radius:10px;box-shadow:0 4px 14px rgba(8,43,96,.08)}
+.feature-icon{width:44px;height:44px;margin:0 auto 14px;display:grid;place-items:center;border-radius:50%;background:#eaf0ff;color:#3156bd;font-size:22px}
+.feature-card h3{margin-bottom:10px;font-size:16px}
+.feature-card p{color:#667085;font-size:12px;line-height:1.7}
+.home-departments{padding:42px max(24px,calc((100% - 1120px)/2));background:#f4f6fa;text-align:center}
+.department-heading{margin-bottom:24px}
+.department-heading h2{margin-bottom:8px;color:#263b59;font-size:26px}
+.department-heading p{color:#667085;font-size:13px}
+.department-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.home-department-card{min-height:115px;padding:20px;display:flex;flex-direction:column;justify-content:center;text-align:left;background:#fff;border:1px solid #e0e5ed;border-radius:9px;box-shadow:0 3px 12px rgba(8,43,96,.05)}
+.home-department-card p{margin-bottom:8px;color:#3156bd;font-size:12px;font-weight:bold;letter-spacing:.06em}
+.home-department-card h3{color:#263b59;font-size:14px;line-height:1.45}
+.explore-button{display:inline-block;margin-top:24px;padding:11px 22px;border-radius:22px;background:#f2c94c;color:#263247;text-decoration:none;font-size:12px;font-weight:bold}
+footer{padding:16px;text-align:center;background:#082b60;color:#fff;font-size:11px}
+@media(max-width:900px){.department-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.hero{min-height:auto;padding:70px 7% 38px;flex-direction:column;text-align:center}.admin-login{right:7%}.hero-content,.hero-image{width:100%}.hero h1{font-size:28px}.hero-line{margin-inline:auto}.hero-image img{height:220px}.features{grid-template-columns:1fr}}
+@media(max-width:480px){.hero{padding-inline:20px}.hero h1{font-size:24px}.hero-image img{height:180px}.about{padding-inline:18px}.department-cards{grid-template-columns:1fr}.home-departments{padding:34px 18px}}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ME | Departments</title>
+    <link rel="stylesheet" href="me.css">
+    <link rel="stylesheet" href="department.css">
+</head>
+<body data-department="ME">
+    <main class="department-page">
+        <p class="eyebrow">Department</p>
+        <h1>Mechanical Engineering</h1>
+        <p class="abbreviation">ME</p>
+        <section class="faculty-section" aria-labelledby="faculty-heading">
+            <h2 id="faculty-heading">Faculty Information</h2>
+            <p class="faculty-empty">No faculty information has been configured.</p>
+        </section>
+        <section class="approved-section"><h2>Approved Timetables</h2><div class="filters"><select id="filter-year"><option value="">All Academic Years</option></select><select id="filter-semester"><option value="">All Semesters</option></select><select id="filter-division"><option value="">All Divisions</option></select></div><div id="approved-timetables"></div></section>
+        <a class="back-link" href="departments.html">Back to Departments</a>
+    </main>
+    <script src="department.js"></script>
+</body>
+</html>
